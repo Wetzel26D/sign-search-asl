@@ -6,11 +6,13 @@ Read each complete fingerspelled clue, then drag through neighboring letters and
 
 ![First round of Sign Search](preview.jpg)
 
+The welcome screen includes an unscored practice puzzle and a QR code for individual play. After the last level, review all 27 terms with a partner.
+
 ## Class play
 
 For a shared scoreboard, project one screen and choose **Host** to set up two to five teams. Have a player perform the vocabulary sign after finding the word. The host judges the sign. The hand drawings show fingerspelling, which is different from the vocabulary sign.
 
-Anyone opening the link on a separate device plays independently. The game saves progress in that browser. Optional class photos stay on the device until reload.
+Anyone opening the link on a separate device plays independently. The game saves progress in that browser. Choose **Host → Add sign photos** to take or select a photo for a specific clue. Optional photos stay on the device until reload.
 
 ## Run locally
 

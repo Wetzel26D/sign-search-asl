@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>Sign Search · ASL Holiday Review</title>
+<!DOCTYPE html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2044%2048%22%20aria-hidden%3D%22true%22%3E%3Cg%20transform%3D%22rotate(-16%2022%2024)%22%3E%3Cpath%20fill%3D%22%23cb4c30%22%20d%3D%22M9%2038V15C9-2%2033-2%2033%2015v7c8-11%2015-2%206%208l-8%209Z%22%2F%3E%3Cpath%20stroke%3D%22%23fff7e7%22%20stroke-width%3D%222%22%20d%3D%22M21%2010v17m-7-13%2014%209m-14%200%2014-9%22%2F%3E%3Crect%20x%3D%226%22%20y%3D%2235%22%20width%3D%2227%22%20height%3D%229%22%20rx%3D%223%22%20fill%3D%22%2318483f%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"><title>Sign Search · ASL Holiday Review</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#faf9f4;color:#182c42;font:16px Arial,sans-serif}button{font:inherit;color:inherit;cursor:pointer;background:none;border:none;padding:0}button:hover{color:#2164ac}header,nav,.row,.actions{display:flex;align-items:center;justify-content:space-between;gap:14px}header{padding:18px 5%;border-bottom:1px solid #d6d9da}strong,h1,h2{font-family:Georgia,serif;letter-spacing:-.04em}strong{font-size:29px}strong span{color:#3469a5}nav,button{font-size:14px;font-weight:600}main,footer{max-width:940px;margin:auto;padding:0 24px}section{text-align:center;padding:32px 0 30px}small{font:bold 11px Arial;letter-spacing:2px;color:#396796;text-transform:uppercase}h1{font-size:clamp(34px,5vw,56px);margin:9px 0}p{line-height:1.5;color:#516175;margin:6px 0}.game{display:grid;grid-template-columns:1fr 1fr;gap:7%}.row{height:42px;border-top:2px solid;font-size:14px;margin-bottom:10px}.row b{font: bold 21px Georgia}.row span{color:#446692}.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}.card{border:1px solid #d1d7df;border-radius:12px;background:white;overflow:hidden;position:relative;min-width:0}.card:hover{box-shadow:0 2px 9px #14386022}.frames{display:flex;justify-content:center;gap:2px;background:#ecf0f6}.card img{width:49.8%;height:clamp(90px,11vw,124px);object-fit:contain}.card label{display:flex;align-items:center;justify-content:space-between;padding:10px;cursor:pointer;min-height:39px}.card i{font-style:normal;color:#526987;font-size:12px}.done{background:#d5e8ff}.theme{margin-top:14px;background:#fbefd0;border-radius:10px;padding:16px;color:#765013;font-weight:bold;font-size:14px}.theme div{margin-top:6px;letter-spacing:2px}.board{display:grid;position:relative;touch-action:none;user-select:none;-webkit-user-select:none;aspect-ratio:var(--ratio);max-height:480px;margin:auto;width:100%;background:#fff;border:1px solid #d7dce2;border-radius:18px;overflow:hidden}.tile{position:relative;font-size:clamp(19px,3vw,29px);font-weight:600;color:#192e48}.tile:hover{background:#3868a30b}.tile.mark{text-decoration:underline;text-decoration-color:#db7927;text-underline-offset:5px}.board svg{position:absolute;width:100%;height:100%;pointer-events:none}.actions{margin:14px 0}.pill,.primary{border:1px solid #b5c2ce;border-radius:30px;padding:10px 18px}.primary{background:#204973;color:white;border-color:#204973}.primary:hover{background:#3267a0;color:white}#status{font-size:14px;text-align:center;overflow-wrap:anywhere}footer{font-size:12px;text-align:center;color:#627287;margin:30px auto}a{color:inherit}dialog{border:none;border-radius:18px;color:inherit;padding:26px;width:min(92%,530px)}dialog.large{width:min(94%,1000px)}dialog::backdrop{background:#11284299}dialog img{min-width:0;width:100%;object-fit:contain;max-height:31vh}dialog .frames{margin:12px 0}dialog h2{font-size:30px;margin:0 0 16px}dialog button{margin-top:14px}dialog .row{border-top:1px solid #ddd;width:100%}#close{float:right;font-size:23px;margin:0 0 5px 14px}button:disabled{opacity:.5;cursor:default}
 @media(max-width:730px){main{max-width:495px;padding:0 15px}.game{display:flex;flex-direction:column;gap:16px}header{padding:12px}nav{gap:10px;font-size:12px}nav button{font-size:12px}strong{font-size:22px}section{padding:16px 0}p{font-size:14px}.cards{grid-template-columns:repeat(4,1fr);gap:5px}.card img{height:58px}.card label{display:block;font-size:11px;padding:5px;min-height:24px}.card i{display:none}.theme{display:flex;justify-content:space-between;padding:10px;font-size:12px}.theme div{margin:0}.row{height:33px;margin-bottom:4px}.row b{font-size:17px}.actions{gap:6px}.pill,.primary{padding:9px 13px}.tile{font-size:21px}}
@@ -340,7 +340,7 @@ nav{gap:9px}#help{font-size:0}#help span{display:inline-grid;font-size:12px;marg
 .project .tile{font-size:25px}.project .card img{height:75px}
 dialog{padding:18px}
 }
-body:has(.challenge) .card img{visibility:hidden}
+body:has(dialog[open] .challenge) .card img{visibility:hidden}
 dialog:has(.challenge)::backdrop{background:#102d27de}
 #status{margin-top:6px;min-height:21px;line-height:21px;font-weight:600;letter-spacing:.04em}
 .actions{margin:6px 0;gap:8px}
@@ -355,10 +355,121 @@ dialog.large .frames{flex-wrap:wrap;gap:12px}
 dialog.large img{width:clamp(52px,9vw,99px);height:clamp(77px,16vh,149px)}
 dialog.large img:only-child{width:100%;height:45vh}
 @media(max-width:730px){.card img{height:48px}.frames{gap:3px;padding:5px 2px}dialog.large .frames{gap:6px}}
+:root{--pine:#173e34;--hair:#173e3440;--red:#a03f26}
+header{padding:13px 0;border-bottom:4px double var(--pine)}
+header strong{font-size:36px}
+.ico{width:17px;height:17px;flex-shrink:0}
+#host,#levels,.actions button{display:inline-flex;align-items:center;justify-content:center;gap:8px}
+nav{gap:20px}header button{min-height:38px}
+button:focus-visible,summary:focus-visible{outline:2px solid #a34929;outline-offset:2px}
+button:hover{color:var(--red)}
+section{padding:19px 0 20px;text-align:center}
+.intro{display:block}.headline{display:flex;align-items:center;justify-content:center;gap:15px;margin:5px 0 8px}
+.sprig{width:85px;color:#315b49;flex-shrink:0}.sprig:last-child{transform:scaleX(-1)}
+#level{font-size:11px;letter-spacing:2px;color:var(--red)}
+h1{font-size:clamp(37px,4vw,51px);line-height:1}
+section p{font:italic 17px Georgia;text-wrap:balance;margin:auto}
+.game{gap:7%;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.game:before{background:var(--hair)}
+.game .row{border-top:1.5px solid var(--pine);height:46px;margin:0 0 6px}
+.row b{font-size:24px}
+.row span{color:#385647}
+#progress,.meter{display:inline-flex;align-items:center;gap:9px}
+.meter{gap:4px}.meter i{height:10px;width:10px;border-radius:50%;border:1px solid #487568}
+.meter i.filled{background:#5389a8;border-color:#5389a8}
+.meter i:last-child{border-color:#ad730d;transform:rotate(45deg);border-radius:1px;margin:0 2px}
+.meter i.filled:last-child{background:#e9b64a}
+.cards{gap:14px}
+.card{border:1px solid #25473744;border-radius:5px;background:#fffdf544;transition:border-color .15s,background .15s}
+.card .frames{background:#e9e4d47a;align-items:center;gap:0;padding:10px 4px}
+.card em{font:bold 16px Georgia;color:#797457;letter-spacing:1px}
+.card img{width:39%;height:clamp(78px,11.4vh,112px)}
+.frames img[src^="data:image/svg"]{filter:saturate(.58) contrast(.93);mix-blend-mode:multiply}
+.card label{border-top:1px solid #173e3426;padding:8px 10px;min-height:36px}
+.card i{color:#3b5a50;display:inline-flex;align-items:center;font:bold 12px Arial}
+.card:hover{border-color:#31584c;background:#fcfaf1}
+.card.done,.card.done:hover{background:#cde2ec}
+.done label{text-decoration:none;font-weight:bold;justify-content:center}
+.theme{padding:14px 12px;margin-top:15px;color:#694713;border-block:1px solid #b3863e;background:#f6db8629}
+.theme span:before{content:'◆';color:#b38421;font:14px Georgia;margin-right:9px}
+.theme div{letter-spacing:.18em}
+.board{border:1px solid #29443745;border-radius:5px;background-color:#fffef740;background-image:radial-gradient(circle,#38534555 1px,transparent 1.4px);background-size:calc(100% / var(--cols)) calc(100% / var(--rows));background-position:calc(50% / (var(--cols) - 1)) calc(50% / (var(--rows) - 1))}
+.tile{font-size:clamp(22px,3.3vh,32px);color:#162f28}
+.tile:hover{color:#172f28;background:#1e4f440b}
+#status{margin:8px 0 6px;line-height:25px;min-height:25px;font:italic 16px/25px Georgia;letter-spacing:0;color:#42594e}
+#status.guess,#status.hit,#status.miss{font:bold 16px/25px Arial;color:#114739;letter-spacing:.08em}
+#status.miss{color:var(--red)}
+.actions{gap:10px;margin:0}
+.actions button{min-height:44px;font-size:15px}
+#submit:disabled{opacity:1;background:#d7ddd0;color:#52645a;border-color:#abb6a8}
+.primary:hover{background:#265d4c;color:white}
+.pill:hover{background:#234c4310;color:#173e34}
+footer{margin-top:22px;border-top:3px double var(--hair)}
+dialog{background-color:#faf7ed;color:var(--pine);border-radius:9px;padding:28px;box-shadow:0 15px 60px #102d2740}
+dialog::backdrop{background:#102d278a}
+#close{height:36px;width:36px;line-height:1;border-radius:50%;margin:-7px -7px 0 5px;background:#173e340c}
+dialog h2{font-size:33px;margin-bottom:12px}
+dialog small{display:block;color:var(--red);margin:0 0 5px}
+dialog p{color:#405349;font-size:16px;margin:10px 0}
+dialog .row{margin:0;min-height:50px;height:auto;padding:11px 4px;text-align:left}
+.levelrow b{font:600 13px Arial;color:#8c482d}
+.levelrow span{margin-left:auto;font-size:15px}
+.levelrow[aria-current=true]{background:#dfe9de}
+.levelrow{padding:12px!important;font:700 17px Georgia}
+dialog.large{text-align:center;width:min(90%,850px)}
+dialog.large h2{margin:5px 0 18px}
+dialog.large .frames{padding:18px 10px;background:#ece8d9;border-block:1px solid var(--hair)}
+dialog.large .frames img:not(:only-child){max-width:calc(12% - 10px)}
+dialog.large button:not(#close){min-height:44px;margin:10px 4px 0}
+.switches{display:grid;grid-template-columns:1fr 1fr}
+.switches button{min-height:44px}
+#notice{font-size:14px}
+.setting{padding:9px 0}
+.setting div button{border:1px solid var(--hair);border-radius:4px}
+.setting div b{display:inline-block;text-align:center;min-width:34px}
+.issue{margin-top:26px;padding-block:24px}
+.issue h2{font-size:44px}
+.issue p:first-of-type{font-weight:bold;color:#974432}
+@media(min-width:731px){
+body:not(.project) .board{height:min(47vh,420px,43vw)}
+body:not(.project) .cards:has(:nth-child(5)) img{height:clamp(52px,7vh,81px)}
+.project .intro p{display:none}.project .headline{margin:2px}
+.project .board{height:min(55vh,43vw)}
+.project .card img{height:16vh}
+.project .cards:has(:nth-child(5)) img{height:10vh}
+}
+@media(min-width:731px) and (max-height:805px){
+header{padding:7px 0}header strong{font-size:30px}section{padding:12px 0}.headline{margin:4px 0}h1{font-size:38px}
+.card .frames{padding-block:6px}.game .row{height:39px}.theme{padding:10px;margin-top:10px}
+footer{margin-top:15px}.cards{gap:10px}
+}
+@media(max-width:730px){
+header{padding:7px 0}header strong{font-size:clamp(20px,6vw,27px)}
+#host .ico{display:none}#levels{gap:5px}nav{gap:10px}#help span{width:22px;height:22px}
+section{padding:12px 0}.headline{gap:7px;margin:4px 0 5px}.sprig{width:13%}
+h1{font-size:clamp(26px,7.5vw,34px);margin:0}
+#level{font-size:10px;letter-spacing:1.6px}section p{font-size:14px;max-width:100%}
+.game{gap:10px}.game .row{height:34px;margin-bottom:3px}.row b{font-size:20px}.row span{font-size:14px}
+.cards{gap:5px}.cards:has(:nth-child(5)){grid-template-columns:repeat(5,minmax(0,1fr))}
+.card .frames{padding:4px 1px}.card img{height:clamp(36px,11.5vw,56px);width:43%}
+.card em{letter-spacing:-1px;font-size:10px}.card label{font:italic 12px Georgia;padding:5px 0;min-height:26px;overflow-wrap:anywhere}.card i{display:none}
+.theme{margin-top:7px;padding:7px;font-size:14px}.theme div{font-size:12px}
+.tile{font-size:clamp(20px,5.7vw,26px)}.actions{gap:6px}.actions button{font-size:14px;gap:5px}
+#status{margin:3px 0;font-size:14px}
+footer{margin-top:12px}
+dialog{padding:20px 16px}dialog h2{font-size:27px}
+dialog.large{width:95%}dialog.large .frames img:not(:only-child){max-width:21%;height:74px}
+dialog.large button:not(#close){padding:8px 10px}
+.switches button{padding:8px;font-size:13px}
+}
+@media(max-width:730px){
+.board{height:min(90vw,44svh);min-height:280px}
+.cards:has(:nth-child(5)) .card label{min-height:39px;align-content:center}
+}
 </style>
-<header><button id=levels>☰ &nbsp; Levels</button><strong><svg viewBox="0 0 44 48" aria-hidden="true"><g transform="rotate(-16 22 24)"><path fill="#cb4c30" d="M9 38V15C9-2 33-2 33 15v7c8-11 15-2 6 8l-8 9Z"/><path stroke="#fff7e7" stroke-width="2" d="M21 10v17m-7-13 14 9m-14 0 14-9"/><rect x="6" y="35" width="27" height="9" rx="3" fill="#18483f"/></g></svg>Sign Search</strong><nav><button id=host>Host</button><button id=help>How to play <span>?</span></button></nav></header>
-<main><section><div class="intro"><b id=level></b><h1></h1><p>Tap a clue for the full fingerspelling. Connect letters, then press Submit.</p></div></section><div id=scores></div><div class=game><div><div class=row><b>ASL clues</b><span id=count></span></div><div class=cards></div><div class=theme></div></div>
-<div><div class=row><b>Letter grid</b><span id=progress></span></div><div class=board></div><div id=status role=status></div><div class=actions><button class=pill id=clear>Clear</button><button class=pill id=hint>Hint</button><button class=primary id=submit disabled>Submit</button></div></div></div></main>
+<header><button id=levels><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16M4 12h16M4 19h16"/></svg>Levels</button><strong><svg viewBox="0 0 44 48" aria-hidden="true"><g transform="rotate(-16 22 24)"><path fill="#cb4c30" d="M9 38V15C9-2 33-2 33 15v7c8-11 15-2 6 8l-8 9Z"/><path stroke="#fff7e7" stroke-width="2" d="M21 10v17m-7-13 14 9m-14 0 14-9"/><rect x="6" y="35" width="27" height="9" rx="3" fill="#18483f"/></g></svg>Sign Search</strong><nav><button id=host><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h5m4 0h9M3 18h9m4 0h5M8 4v4h4V4zM12 16v4h4v-4z"/></svg>Host</button><button id=help aria-label="How to play">How to play <span>?</span></button></nav></header>
+<main><section><div class="intro"><b id=level></b><div class="headline"><svg class="sprig" aria-hidden="true" viewBox="0 0 94 38"><path d="M4 26 Q42 22 88 13" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="currentColor" d="M14 25q-7 0 -10 -7q11 2 10 7"/><path fill="currentColor" d="M14 25q-7 0 -10 11q11 -2 10 -11"/><path fill="currentColor" d="M20 24.02q-7 0 -12.201965924312825 -7q11 2 12.201965924312825 7"/><path fill="currentColor" d="M20 24.02q-7 0 -12.201965924312825 11q11 -2 12.201965924312825 -11"/><path fill="currentColor" d="M26 23.04q-7 0 -14.180368089536746 -7q11 2 14.180368089536746 7"/><path fill="currentColor" d="M26 23.04q-7 0 -14.180368089536746 11q11 -2 14.180368089536746 -11"/><path fill="currentColor" d="M32 22.06q-7 0 -15.734340978106989 -7q11 2 15.734340978106989 7"/><path fill="currentColor" d="M32 22.06q-7 0 -15.734340978106989 11q11 -2 15.734340978106989 -11"/><path fill="currentColor" d="M38 21.08q-7 0 -16.706111022024572 -7q11 2 16.706111022024572 7"/><path fill="currentColor" d="M38 21.08q-7 0 -16.706111022024572 11q11 -2 16.706111022024572 -11"/><path fill="currentColor" d="M44 20.1q-7 0 -16.997015221290535 -7q11 2 16.997015221290535 7"/><path fill="currentColor" d="M44 20.1q-7 0 -16.997015221290535 11q11 -2 16.997015221290535 -11"/><path fill="currentColor" d="M50 19.12q-7 0 -16.577518315797274 -7q11 2 16.577518315797274 7"/><path fill="currentColor" d="M50 19.12q-7 0 -16.577518315797274 11q11 -2 16.577518315797274 -11"/><path fill="currentColor" d="M56 18.14q-7 0 -15.49021147559094 -7q11 2 15.49021147559094 7"/><path fill="currentColor" d="M56 18.14q-7 0 -15.49021147559094 11q11 -2 15.49021147559094 -11"/><path fill="currentColor" d="M62 17.16q-7 0 -13.845488054989886 -7q11 2 13.845488054989886 7"/><path fill="currentColor" d="M62 17.16q-7 0 -13.845488054989886 11q11 -2 13.845488054989886 -11"/><path fill="currentColor" d="M68 16.18q-7 0 -11.810335447627775 -7q11 2 11.810335447627775 7"/><path fill="currentColor" d="M68 16.18q-7 0 -11.810335447627775 11q11 -2 11.810335447627775 -11"/><path fill="currentColor" d="M74 15.2q-7 0 -9.59138099600694 -7q11 2 9.59138099600694 7"/><path fill="currentColor" d="M74 15.2q-7 0 -9.59138099600694 11q11 -2 9.59138099600694 -11"/><g fill="#b43e28"><circle cx="71" cy="11" r="4"/><circle cx="79" cy="9" r="3"/><circle cx="77" cy="18" r="4"/></g></svg><h1></h1><svg class="sprig" aria-hidden="true" viewBox="0 0 94 38"><path d="M4 26 Q42 22 88 13" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="currentColor" d="M14 25q-7 0 -10 -7q11 2 10 7"/><path fill="currentColor" d="M14 25q-7 0 -10 11q11 -2 10 -11"/><path fill="currentColor" d="M20 24.02q-7 0 -12.201965924312825 -7q11 2 12.201965924312825 7"/><path fill="currentColor" d="M20 24.02q-7 0 -12.201965924312825 11q11 -2 12.201965924312825 -11"/><path fill="currentColor" d="M26 23.04q-7 0 -14.180368089536746 -7q11 2 14.180368089536746 7"/><path fill="currentColor" d="M26 23.04q-7 0 -14.180368089536746 11q11 -2 14.180368089536746 -11"/><path fill="currentColor" d="M32 22.06q-7 0 -15.734340978106989 -7q11 2 15.734340978106989 7"/><path fill="currentColor" d="M32 22.06q-7 0 -15.734340978106989 11q11 -2 15.734340978106989 -11"/><path fill="currentColor" d="M38 21.08q-7 0 -16.706111022024572 -7q11 2 16.706111022024572 7"/><path fill="currentColor" d="M38 21.08q-7 0 -16.706111022024572 11q11 -2 16.706111022024572 -11"/><path fill="currentColor" d="M44 20.1q-7 0 -16.997015221290535 -7q11 2 16.997015221290535 7"/><path fill="currentColor" d="M44 20.1q-7 0 -16.997015221290535 11q11 -2 16.997015221290535 -11"/><path fill="currentColor" d="M50 19.12q-7 0 -16.577518315797274 -7q11 2 16.577518315797274 7"/><path fill="currentColor" d="M50 19.12q-7 0 -16.577518315797274 11q11 -2 16.577518315797274 -11"/><path fill="currentColor" d="M56 18.14q-7 0 -15.49021147559094 -7q11 2 15.49021147559094 7"/><path fill="currentColor" d="M56 18.14q-7 0 -15.49021147559094 11q11 -2 15.49021147559094 -11"/><path fill="currentColor" d="M62 17.16q-7 0 -13.845488054989886 -7q11 2 13.845488054989886 7"/><path fill="currentColor" d="M62 17.16q-7 0 -13.845488054989886 11q11 -2 13.845488054989886 -11"/><path fill="currentColor" d="M68 16.18q-7 0 -11.810335447627775 -7q11 2 11.810335447627775 7"/><path fill="currentColor" d="M68 16.18q-7 0 -11.810335447627775 11q11 -2 11.810335447627775 -11"/><path fill="currentColor" d="M74 15.2q-7 0 -9.59138099600694 -7q11 2 9.59138099600694 7"/><path fill="currentColor" d="M74 15.2q-7 0 -9.59138099600694 11q11 -2 9.59138099600694 -11"/><g fill="#b43e28"><circle cx="71" cy="11" r="4"/><circle cx="79" cy="9" r="3"/><circle cx="77" cy="18" r="4"/></g></svg></div><p>Open a clue to see every letter. Trace your answer and press Submit.</p></div></section><div id=scores></div><div class=game><div><div class=row><b>ASL clues</b><span id=count></span></div><div class=cards></div><div class=theme></div></div>
+<div><div class=row><b>Letter grid</b><span id=progress></span></div><div class=board></div><div id=status role=status></div><div class=actions><button class=pill id=clear><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19L19 5"/></svg>Clear</button><button class=pill id=hint>Hint</button><button class=primary id=submit disabled><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>Submit</button></div></div></div></main>
 <footer>ASL holiday review · Hand illustrations from <a href="https://commons.wikimedia.org/wiki/File:Asl_alphabet_gallaudet.svg" target="_blank" rel="noopener">Wikimedia Commons</a> (CC0)</footer>
 <dialog><button id=close aria-label=Close>×</button><article></article></dialog>
 <script>
@@ -384,12 +495,13 @@ function selectPhotos(input){
  }
  render();$('#photoCount').textContent=used+' matched out of '+input.files.length+'. '+localPics.size+' photo clues active.'
 }
-function frames(g){return '<div class=frames>'+g.map(x=>'<img alt="" src="'+x+'">').join('')+'</div>'}
+function frames(g,preview=false){return '<div class=frames>'+g.map(x=>'<img alt="" src="'+x+'">').join(preview?'<em aria-hidden="true">···</em>':'')+'</div>'}
 function modal(html,large=false){pause();scorebar();$('#close').hidden=state.pending!=null;dlg.className=large?'large':'';$('article').innerHTML=html;if(!dlg.open)dlg.showModal()}
+dlg.addEventListener('click',e=>{if(e.target!==dlg||state.pending!=null)return;const r=dlg.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dlg.close()})
 $('#close').onclick=()=>dlg.close()
 function show(i){
  let gs=groups(words[i])
- modal('<h2>'+(localPics.has(clean(words[i]))?'Photo clue ':'Fingerspelling ')+(i+1)+'</h2>'+gs.map(frames).join('')+'<p>Read from left to right. '+(gs.length>1?'Each row shows one part of the answer. ':'')+(solved.includes(i)?words[i]:lengths(words[i]))+'</p><button class=pill onclick="show('+(i+1)%(words.length-1)+')">Next clue</button>',true)
+ modal('<h2>'+(localPics.has(clean(words[i]))?'Photo clue ':'Fingerspelling ')+(i+1)+'</h2>'+gs.map(g=>frames(g)).join('')+'<p>'+ (localPics.has(clean(words[i]))?'':gs.length>1?'Read each word from left to right. ':'Read from left to right. ')+(solved.includes(i)?words[i]:lengths(words[i]))+'</p><button class=pill onclick="show('+(i+1)%(words.length-1)+')">Next clue</button> <button class=primary onclick="dlg.close()">Back to grid</button>',true)
 }
 function lengths(w){return w.split(' ').map(x=>clean(x).length).join(' + ')+' letters'}
 function load(n){
@@ -398,7 +510,7 @@ function load(n){
  rows=Math.ceil(letters.length/c)
  $('#level').textContent='ASL Holidays   •   Level '+(n+1)+' of 5'
  $('h1').textContent=title
- board.style.cssText='grid-template-columns:repeat('+c+',1fr);grid-template-rows:repeat('+rows+',1fr);--ratio:'+c+'/'+rows
+ board.style.cssText='--cols:'+c+';--rows:'+rows+';grid-template-columns:repeat('+c+',1fr);grid-template-rows:repeat('+rows+',1fr);--ratio:'+c+'/'+rows
  board.innerHTML='<svg></svg>'+Array.from({length:rows*c},(_,j)=>letters[j]?'<button class=tile data-j='+j+'>'+letters[j]+'</button>':'<div></div>').join('')
  selection=[];tip=[];scorebar();render();message(state.timer?'Start the timer':'Drag or tap letters')
 }
@@ -407,10 +519,10 @@ function render(){
  $('#count').textContent=solved.filter(i=>i!==last).length+' of '+last+' found'
  $('.cards').innerHTML=words.slice(0,last).map((w,i)=>{
  let g=groups(w),a=g[0],b=g.at(-1),ok=solved.includes(i)
- return '<button class="card '+(ok?'done':'')+'" onclick="show('+i+')" aria-label="Enlarge clue '+(i+1)+'">'+frames(a.length===1?a:[a[0],b.at(-1)])+'<label>'+(ok?'✓ '+w:'<i>0'+(i+1)+'</i>'+lengths(w)+'<i>+</i>')+'</label></button>'}).join('')
- $('.theme').innerHTML='Hidden theme<div>'+(solved.includes(last)?'✓ '+words[last]:words[last].split(' ').map(x=>'_'.repeat(clean(x).length)).join(' &nbsp; '))+'</div>'
- $('#progress').textContent=solved.length+' / '+words.length+' answers'
- $('#hint').textContent=solved.length===words.length?'Results':'Hint'
+ return '<button class="card '+(ok?'done':'')+'" onclick="show('+i+')" aria-label="Enlarge clue '+(i+1)+'">'+frames(a.length===1?a:[a[0],b.at(-1)],true)+'<label>'+(ok?'✓ '+w:'<i>0'+(i+1)+'</i>'+lengths(w)+'<i><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0-14 0M15 15l6 6M7 10h6m-3-3v6"/></svg></i>')+'</label></button>'}).join('')
+ $('.theme').innerHTML='<span>Hidden theme</span><div>'+(solved.includes(last)?'✓ '+words[last]:words[last].split(' ').map(x=>'_'.repeat(clean(x).length)).join(' &nbsp; '))+'</div>'
+ $('#progress').innerHTML='<span class=meter aria-hidden=true>'+words.map((_,i)=>'<i class="'+(solved.includes(i)?'filled':'')+'"></i>').join('')+'</span>'+solved.length+' / '+words.length
+ $('#hint').innerHTML=solved.length===words.length?'Results':'<svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6m-5 3h4M9 15c0-3-4-3-4-7a7 7 0 0114 0c0 4-4 4-4 7Z"/></svg>Hint'
  draw()
 }
 function draw(){
@@ -432,7 +544,11 @@ function draw(){
  }
  svg.innerHTML=solved.map(i=>line(paths[i],i===words.length-1?'#ffd15a':'#99caf5')).join('')+tip.map(pencil).join('')+line(selection,'#a6dfd5')
 }
-function message(s){$('#status').textContent=s}
+function message(s){
+ const status=$('#status')
+ status.textContent=s
+ status.className=selection.length?'guess':s==='Try again'?'miss':s.includes('+')?'hit':''
+}
 function reset(s='Drag or tap letters'){selection=[];message(s);draw()}
 function pick(j){
  if(blocked()||j==null||!letters[j]||solved.length===words.length)return
@@ -573,15 +689,15 @@ async function screenMode(){
  catch{$('#notice').textContent='Fullscreen is unavailable here. Open the file in Chrome or use your browser’s fullscreen command.'}
 }
 function host(){
- modal('<h2>Host desk</h2><div class=setting><b>Players</b><select aria-label="Team count" onchange="configure(+this.value)">'+[0,2,3,4,5].map(n=>'<option value="'+n+'" '+(n===teams()?'selected':'')+'>'+(n?n+' teams':'Solo')+'</option>').join('')+'</select></div><p>Teams take turns on this screen. Each sign earns 1 point. The gold theme earns 2 without a sign challenge.</p>'+
+ modal('<small>Classroom controls</small><h2>Host desk</h2><div class=setting><b>Players</b><select aria-label="Team count" onchange="configure(+this.value)">'+[0,2,3,4,5].map(n=>'<option value="'+n+'" '+(n===teams()?'selected':'')+'>'+(n?n+' teams':'Solo')+'</option>').join('')+'</select></div><p>Play on one screen. Earn 1 point per sign and 2 for the hidden theme.</p>'+
  state.scores.map((v,i)=>'<div class=setting>Team '+(i+1)+(i===state.turn?' · up next':'')+'<div><button aria-label="Subtract from team '+(i+1)+'" onclick="adjust('+i+',-1)">−</button> <b>'+v+'</b> <button aria-label="Add to team '+(i+1)+'" onclick="adjust('+i+',1)">+</button></div></div>').join('')+
- '<div class=tools>'+Object.entries({timer:'30-second timer',challenge:'Sign challenge',project:'Projector',sound:'Sound'}).map(([k,name])=>'<button class=pill aria-pressed="'+state[k]+'" onclick="toggle(\''+k+'\')">'+name+' · '+(state[k]?'On':'Off')+'</button>').join('')+
- '<button class=pill onclick="screenMode()">'+(document.fullscreenElement?'Exit fullscreen':'Fullscreen')+'</button><button class=pill onclick="shuffle()">Shuffle grid</button></div><p id=notice>Shuffle keeps found answers. Changing team count removes scores for teams you remove.</p><div class=setting><label>Jump to level <select aria-label="Jump to level" onchange="load(+this.value)">'+rounds.map((r,i)=>'<option value="'+i+'" '+(i===state.level?'selected':'')+'>'+(i+1)+'</option>').join('')+'</select></label><button onclick="answerKey()">Answer key</button></div><details><summary>Use class photos</summary><p>Choose your own sign pictures named for the answers, such as cold.jpg or Snow Ball.png. Photos stay on this device until you reload. Use one JPG, PNG or WebP per clue.</p><input type=file multiple accept="image/png,image/jpeg,image/webp" onchange="selectPhotos(this)"><p id=photoCount></p></details><div class=tools><button class=primary onclick="dlg.close()">Play</button><button onclick="results(true)">Results</button><button onclick="restart()">New game</button></div>')
+ '<div class="tools switches">'+Object.entries({timer:'30-second timer',challenge:'Sign challenge',project:'Projector',sound:'Sound'}).map(([k,name])=>'<button class=pill aria-pressed="'+state[k]+'" onclick="toggle(\''+k+'\')">'+name+' · '+(state[k]?'On':'Off')+'</button>').join('')+
+ '<button class=pill onclick="screenMode()">'+(document.fullscreenElement?'Exit fullscreen':'Fullscreen')+'</button><button class=pill onclick="shuffle()">Shuffle grid</button></div><p id=notice>Shuffling keeps solved words. Removing a team clears its score.</p><div class=setting><label>Jump to level <select aria-label="Jump to level" onchange="load(+this.value)">'+rounds.map((r,i)=>'<option value="'+i+'" '+(i===state.level?'selected':'')+'>'+(i+1)+'</option>').join('')+'</select></label><button onclick="answerKey()">Answer key</button></div><details><summary>Use class photos</summary><p>Choose your own sign pictures named for the answers, such as cold.jpg or Snow Ball.png. Photos stay on this device until you reload. Use one JPG, PNG or WebP per clue.</p><input type=file multiple accept="image/png,image/jpeg,image/webp" onchange="selectPhotos(this)"><p id=photoCount></p></details><div class=tools><button class=primary onclick="dlg.close()">Play</button><button onclick="results(true)">Results</button><button onclick="restart()">New game</button></div>')
 }
 function results(final=false){
  const n=state.level,end=final||n===4,best=Math.max(...state.scores),winners=state.scores.flatMap((v,i)=>v===best?['Team '+(i+1)]:[])
  const headline=end?(teams()?(winners.length>1?winners.join(' & ')+' tie!':winners[0]+' wins!'):(state.solved.flat().length===27?'All five levels complete!':'Holiday results')):'Level '+(n+1)+' complete!'
- modal('<div class=issue><small>Sign Search &nbsp; / &nbsp; '+(end?'Final edition':'Holiday edition')+'</small><h2>'+headline+'</h2><p>'+(teams()?state.scores.map((v,i)=>'Team '+(i+1)+' · '+v).join(' &nbsp; | &nbsp; '):state.solo+' points')+'</p><p>'+state.solved.flat().length+' of 27 filled · '+state.reveals+' revealed · '+state.hints+' hints</p>'+(end?'':'<p>'+words.join(' · ')+'</p><h3>Up next &nbsp; '+rounds[n+1][0]+'</h3>')+(end?'<button class=primary onclick="restart()">Play again</button>':'<button class=primary onclick="load('+(n+1)+')">Next level</button>')+'</div>')
+ modal('<div class=issue><small>Sign Search &nbsp; / &nbsp; '+(end?'Final edition':'Holiday edition')+'</small><h2>'+headline+'</h2><p>'+(teams()?state.scores.map((v,i)=>'Team '+(i+1)+' · '+v).join(' &nbsp; | &nbsp; '):state.solo+(state.solo===1?' point':' points'))+'</p><p>'+state.solved.flat().length+' of 27 filled · '+state.reveals+' revealed · '+state.hints+' '+(state.hints===1?'hint':'hints')+'</p>'+(end?'':'<p>'+words.join(' · ')+'</p><h3>Up next &nbsp; '+rounds[n+1][0]+'</h3>')+(end?'<button class=primary onclick="restart()">Play again</button>':'<button class=primary onclick="load('+(n+1)+')">Next level</button>')+'</div>')
 }
 function restart(){
  modal('<h2>Start over?</h2><p>Clear all five levels, scores and hints. Your team and display settings stay the same.</p><button class=primary onclick="newGame()">Reset game</button>')
@@ -592,6 +708,6 @@ function newGame(){
 }
 $('#host').onclick=host
 dlg.oncancel=e=>{if(state.pending!=null)e.preventDefault()}
-$('#levels').onclick=()=>modal('<h2>Levels</h2>'+rounds.map(([t,,ws],i)=>'<button class=row '+(i&&state.solved[i-1].length!==rounds[i-1][2].length?'disabled':'')+' onclick="load('+i+')">'+(i+1)+'. '+t+'<span>'+state.solved[i].length+'/'+ws.length+'</span></button>').join('')+'<button onclick="restart()">Start over</button>')
+$('#levels').onclick=()=>modal('<small>ASL holidays</small><h2>Levels</h2>'+rounds.map(([t,,ws],i)=>'<button class="row levelrow" aria-current="'+(state.level===i)+'" '+(i&&state.solved[i-1].length!==rounds[i-1][2].length?'disabled':'')+' onclick="load('+i+')">'+'<b>0'+(i+1)+'</b>'+t+'<span>'+state.solved[i].length+'/'+ws.length+'</span></button>').join('')+'<button onclick="restart()">Start over</button>')
 load(state.level);if(state.pending!=null)challenge();new ResizeObserver(draw).observe(board)
 </script></html>

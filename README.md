@@ -10,9 +10,9 @@ The welcome screen includes an unscored practice puzzle and a QR code for indivi
 
 ## Class play
 
-For a shared scoreboard, project one screen and choose **Host** to set up two to five teams. Have a player perform the vocabulary sign after finding the word. The host judges the sign. The hand drawings show fingerspelling, which is different from the vocabulary sign.
+Play independently on your own device. After finding a word, try signing it for a partner.
 
-Anyone opening the link on a separate device plays independently. The game saves progress in that browser. Choose **Host → Add sign photos** to take or select a photo for a specific clue. Optional photos stay on the device until reload.
+The game saves progress in that browser. Choose **Settings → Add sign photos** to take or select a photo for a specific clue. Optional photos stay on the device until reload.
 
 ## Run locally
 

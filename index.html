@@ -359,7 +359,7 @@ dialog.large img:only-child{width:100%;height:45vh}
 header{padding:13px 0;border-bottom:4px double var(--pine)}
 header strong{font-size:36px}
 .ico{width:17px;height:17px;flex-shrink:0}
-#host,#levels,.actions button{display:inline-flex;align-items:center;justify-content:center;gap:8px}
+#levels,.actions button{display:inline-flex;align-items:center;justify-content:center;gap:8px}
 nav{gap:20px}header button{min-height:38px}
 button:focus-visible,summary:focus-visible{outline:2px solid #a34929;outline-offset:2px}
 button:hover{color:var(--red)}
@@ -445,7 +445,7 @@ footer{margin-top:15px}.cards{gap:10px}
 }
 @media(max-width:730px){
 header{padding:7px 0}header strong{font-size:clamp(20px,6vw,27px)}
-#host .ico{display:none}#levels{gap:5px}nav{gap:10px}#help span{width:22px;height:22px}
+#levels{gap:5px}nav{gap:10px}#help span{width:22px;height:22px}
 section{padding:12px 0}.headline{gap:7px;margin:4px 0 5px}.sprig{width:13%}
 h1{font-size:clamp(26px,7.5vw,34px);margin:0}
 #level{font-size:10px;letter-spacing:1.6px}section p{font-size:14px;max-width:100%}
@@ -607,7 +607,7 @@ h1{font-size:clamp(29px,8vw,36px)}.row b{font-size:22px}.tile{font-size:clamp(22
 .answer,.done .answer{text-align:right}
 .board{height:min(83vw,37svh)}
 }
-#front,.cover header,.cover main,.practicing #host,.practicing #levels,.practicing .intro p,#exitPractice{display:none}
+#front,.cover header,.cover main,.practicing #levels,.practicing .intro p,#exitPractice{display:none}
 .cover #front{display:block;width:min(92%,920px);margin:clamp(22px,7vh,80px) auto 40px}
 .cover footer{margin-top:0}
 .editionline{display:flex;align-items:center;justify-content:space-between;gap:10px;border-block:3px double var(--pine);padding:11px 0;color:var(--pine);font:700 12px Arial;letter-spacing:1.6px;text-transform:uppercase}
@@ -655,17 +655,18 @@ footer .footnav button{color:var(--pine);text-decoration:underline;text-underlin
 .byline{flex-direction:column;gap:8px;font-size:15px;text-align:center}
 .study h2{font-size:30px}.study select{margin:10px 0}
 }
+.byline{justify-content:center}
 </style>
 <div id="front"><div class="editionline"><span>ASL · Period 1</span><em>Holiday Edition</em><span>Class review</span></div>
 <div class="frontgrid"><div class="lead"><div class="frontmark"><svg class="sprig" aria-hidden="true" viewBox="0 0 94 38"><path d="M4 26 Q42 22 88 13" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="currentColor" d="M14 25q-7 0 -10 -7q11 2 10 7"/><path fill="currentColor" d="M14 25q-7 0 -10 11q11 -2 10 -11"/><path fill="currentColor" d="M20 24.02q-7 0 -12.201965924312825 -7q11 2 12.201965924312825 7"/><path fill="currentColor" d="M20 24.02q-7 0 -12.201965924312825 11q11 -2 12.201965924312825 -11"/><path fill="currentColor" d="M26 23.04q-7 0 -14.180368089536746 -7q11 2 14.180368089536746 7"/><path fill="currentColor" d="M26 23.04q-7 0 -14.180368089536746 11q11 -2 14.180368089536746 -11"/><path fill="currentColor" d="M32 22.06q-7 0 -15.734340978106989 -7q11 2 15.734340978106989 7"/><path fill="currentColor" d="M32 22.06q-7 0 -15.734340978106989 11q11 -2 15.734340978106989 -11"/><path fill="currentColor" d="M38 21.08q-7 0 -16.706111022024572 -7q11 2 16.706111022024572 7"/><path fill="currentColor" d="M38 21.08q-7 0 -16.706111022024572 11q11 -2 16.706111022024572 -11"/><path fill="currentColor" d="M44 20.1q-7 0 -16.997015221290535 -7q11 2 16.997015221290535 7"/><path fill="currentColor" d="M44 20.1q-7 0 -16.997015221290535 11q11 -2 16.997015221290535 -11"/><path fill="currentColor" d="M50 19.12q-7 0 -16.577518315797274 -7q11 2 16.577518315797274 7"/><path fill="currentColor" d="M50 19.12q-7 0 -16.577518315797274 11q11 -2 16.577518315797274 -11"/><path fill="currentColor" d="M56 18.14q-7 0 -15.49021147559094 -7q11 2 15.49021147559094 7"/><path fill="currentColor" d="M56 18.14q-7 0 -15.49021147559094 11q11 -2 15.49021147559094 -11"/><path fill="currentColor" d="M62 17.16q-7 0 -13.845488054989886 -7q11 2 13.845488054989886 7"/><path fill="currentColor" d="M62 17.16q-7 0 -13.845488054989886 11q11 -2 13.845488054989886 -11"/><path fill="currentColor" d="M68 16.18q-7 0 -11.810335447627775 -7q11 2 11.810335447627775 7"/><path fill="currentColor" d="M68 16.18q-7 0 -11.810335447627775 11q11 -2 11.810335447627775 -11"/><path fill="currentColor" d="M74 15.2q-7 0 -9.59138099600694 -7q11 2 9.59138099600694 7"/><path fill="currentColor" d="M74 15.2q-7 0 -9.59138099600694 11q11 -2 9.59138099600694 -11"/><g fill="#b43e28"><circle cx="71" cy="11" r="4"/><circle cx="79" cy="9" r="3"/><circle cx="77" cy="18" r="4"/></g></svg><svg viewBox="0 0 44 48" aria-hidden="true"><g transform="rotate(-16 22 24)"><path fill="#cb4c30" d="M9 38V15C9-2 33-2 33 15v7c8-11 15-2 6 8l-8 9Z"/><path stroke="#fff7e7" stroke-width="2" d="M21 10v17m-7-13 14 9m-14 0 14-9"/><rect x="6" y="35" width="27" height="9" rx="3" fill="#18483f"/></g></svg><svg class="sprig" aria-hidden="true" viewBox="0 0 94 38"><path d="M4 26 Q42 22 88 13" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="currentColor" d="M14 25q-7 0 -10 -7q11 2 10 7"/><path fill="currentColor" d="M14 25q-7 0 -10 11q11 -2 10 -11"/><path fill="currentColor" d="M20 24.02q-7 0 -12.201965924312825 -7q11 2 12.201965924312825 7"/><path fill="currentColor" d="M20 24.02q-7 0 -12.201965924312825 11q11 -2 12.201965924312825 -11"/><path fill="currentColor" d="M26 23.04q-7 0 -14.180368089536746 -7q11 2 14.180368089536746 7"/><path fill="currentColor" d="M26 23.04q-7 0 -14.180368089536746 11q11 -2 14.180368089536746 -11"/><path fill="currentColor" d="M32 22.06q-7 0 -15.734340978106989 -7q11 2 15.734340978106989 7"/><path fill="currentColor" d="M32 22.06q-7 0 -15.734340978106989 11q11 -2 15.734340978106989 -11"/><path fill="currentColor" d="M38 21.08q-7 0 -16.706111022024572 -7q11 2 16.706111022024572 7"/><path fill="currentColor" d="M38 21.08q-7 0 -16.706111022024572 11q11 -2 16.706111022024572 -11"/><path fill="currentColor" d="M44 20.1q-7 0 -16.997015221290535 -7q11 2 16.997015221290535 7"/><path fill="currentColor" d="M44 20.1q-7 0 -16.997015221290535 11q11 -2 16.997015221290535 -11"/><path fill="currentColor" d="M50 19.12q-7 0 -16.577518315797274 -7q11 2 16.577518315797274 7"/><path fill="currentColor" d="M50 19.12q-7 0 -16.577518315797274 11q11 -2 16.577518315797274 -11"/><path fill="currentColor" d="M56 18.14q-7 0 -15.49021147559094 -7q11 2 15.49021147559094 7"/><path fill="currentColor" d="M56 18.14q-7 0 -15.49021147559094 11q11 -2 15.49021147559094 -11"/><path fill="currentColor" d="M62 17.16q-7 0 -13.845488054989886 -7q11 2 13.845488054989886 7"/><path fill="currentColor" d="M62 17.16q-7 0 -13.845488054989886 11q11 -2 13.845488054989886 -11"/><path fill="currentColor" d="M68 16.18q-7 0 -11.810335447627775 -7q11 2 11.810335447627775 7"/><path fill="currentColor" d="M68 16.18q-7 0 -11.810335447627775 11q11 -2 11.810335447627775 -11"/><path fill="currentColor" d="M74 15.2q-7 0 -9.59138099600694 -7q11 2 9.59138099600694 7"/><path fill="currentColor" d="M74 15.2q-7 0 -9.59138099600694 11q11 -2 9.59138099600694 -11"/><g fill="#b43e28"><circle cx="71" cy="11" r="4"/><circle cx="79" cy="9" r="3"/><circle cx="77" cy="18" r="4"/></g></svg></div>
 <h1>Sign Search</h1><p>Read the fingerspelling, trace each word, then sign it for a partner. Find the hidden theme in every round.</p>
 <div class="tools"><button class="primary" id="begin" onclick="begin()">Start game</button><button class="pill" id="practice" onclick="practice()">Practice round</button></div><div id="resume"></div></div>
 <aside class="share"><h2>Play on your phone</h2><button onclick="scan()" aria-label="Enlarge QR code"><img id="code" src="data:image/png;base64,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" alt="Scan to play Sign Search"></button><p>Scan for your own game. Tap the code to enlarge it.</p></aside></div>
-<div class="byline"><span>By Andrew Wetzel &amp; Liam Bailey</span><button onclick="classroom()">Host a team game on one screen</button></div></div>
-<header><button id=levels><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16M4 12h16M4 19h16"/></svg>Levels</button><strong role="button" tabindex="0" aria-label="Sign Search home" onclick="home()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();home()}"><svg viewBox="0 0 44 48" aria-hidden="true"><g transform="rotate(-16 22 24)"><path fill="#cb4c30" d="M9 38V15C9-2 33-2 33 15v7c8-11 15-2 6 8l-8 9Z"/><path stroke="#fff7e7" stroke-width="2" d="M21 10v17m-7-13 14 9m-14 0 14-9"/><rect x="6" y="35" width="27" height="9" rx="3" fill="#18483f"/></g></svg>Sign Search</strong><nav><button id=host><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h5m4 0h9M3 18h9m4 0h5M8 4v4h4V4zM12 16v4h4v-4z"/></svg>Host</button><button id=help aria-label="How to play">How to play <span>?</span></button></nav></header>
-<main><section><div class="intro"><b id=level></b><div class="headline"><svg class="sprig" aria-hidden="true" viewBox="0 0 94 38"><path d="M4 26 Q42 22 88 13" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="currentColor" d="M14 25q-7 0 -10 -7q11 2 10 7"/><path fill="currentColor" d="M14 25q-7 0 -10 11q11 -2 10 -11"/><path fill="currentColor" d="M20 24.02q-7 0 -12.201965924312825 -7q11 2 12.201965924312825 7"/><path fill="currentColor" d="M20 24.02q-7 0 -12.201965924312825 11q11 -2 12.201965924312825 -11"/><path fill="currentColor" d="M26 23.04q-7 0 -14.180368089536746 -7q11 2 14.180368089536746 7"/><path fill="currentColor" d="M26 23.04q-7 0 -14.180368089536746 11q11 -2 14.180368089536746 -11"/><path fill="currentColor" d="M32 22.06q-7 0 -15.734340978106989 -7q11 2 15.734340978106989 7"/><path fill="currentColor" d="M32 22.06q-7 0 -15.734340978106989 11q11 -2 15.734340978106989 -11"/><path fill="currentColor" d="M38 21.08q-7 0 -16.706111022024572 -7q11 2 16.706111022024572 7"/><path fill="currentColor" d="M38 21.08q-7 0 -16.706111022024572 11q11 -2 16.706111022024572 -11"/><path fill="currentColor" d="M44 20.1q-7 0 -16.997015221290535 -7q11 2 16.997015221290535 7"/><path fill="currentColor" d="M44 20.1q-7 0 -16.997015221290535 11q11 -2 16.997015221290535 -11"/><path fill="currentColor" d="M50 19.12q-7 0 -16.577518315797274 -7q11 2 16.577518315797274 7"/><path fill="currentColor" d="M50 19.12q-7 0 -16.577518315797274 11q11 -2 16.577518315797274 -11"/><path fill="currentColor" d="M56 18.14q-7 0 -15.49021147559094 -7q11 2 15.49021147559094 7"/><path fill="currentColor" d="M56 18.14q-7 0 -15.49021147559094 11q11 -2 15.49021147559094 -11"/><path fill="currentColor" d="M62 17.16q-7 0 -13.845488054989886 -7q11 2 13.845488054989886 7"/><path fill="currentColor" d="M62 17.16q-7 0 -13.845488054989886 11q11 -2 13.845488054989886 -11"/><path fill="currentColor" d="M68 16.18q-7 0 -11.810335447627775 -7q11 2 11.810335447627775 7"/><path fill="currentColor" d="M68 16.18q-7 0 -11.810335447627775 11q11 -2 11.810335447627775 -11"/><path fill="currentColor" d="M74 15.2q-7 0 -9.59138099600694 -7q11 2 9.59138099600694 7"/><path fill="currentColor" d="M74 15.2q-7 0 -9.59138099600694 11q11 -2 9.59138099600694 -11"/><g fill="#b43e28"><circle cx="71" cy="11" r="4"/><circle cx="79" cy="9" r="3"/><circle cx="77" cy="18" r="4"/></g></svg><h1></h1><svg class="sprig" aria-hidden="true" viewBox="0 0 94 38"><path d="M4 26 Q42 22 88 13" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="currentColor" d="M14 25q-7 0 -10 -7q11 2 10 7"/><path fill="currentColor" d="M14 25q-7 0 -10 11q11 -2 10 -11"/><path fill="currentColor" d="M20 24.02q-7 0 -12.201965924312825 -7q11 2 12.201965924312825 7"/><path fill="currentColor" d="M20 24.02q-7 0 -12.201965924312825 11q11 -2 12.201965924312825 -11"/><path fill="currentColor" d="M26 23.04q-7 0 -14.180368089536746 -7q11 2 14.180368089536746 7"/><path fill="currentColor" d="M26 23.04q-7 0 -14.180368089536746 11q11 -2 14.180368089536746 -11"/><path fill="currentColor" d="M32 22.06q-7 0 -15.734340978106989 -7q11 2 15.734340978106989 7"/><path fill="currentColor" d="M32 22.06q-7 0 -15.734340978106989 11q11 -2 15.734340978106989 -11"/><path fill="currentColor" d="M38 21.08q-7 0 -16.706111022024572 -7q11 2 16.706111022024572 7"/><path fill="currentColor" d="M38 21.08q-7 0 -16.706111022024572 11q11 -2 16.706111022024572 -11"/><path fill="currentColor" d="M44 20.1q-7 0 -16.997015221290535 -7q11 2 16.997015221290535 7"/><path fill="currentColor" d="M44 20.1q-7 0 -16.997015221290535 11q11 -2 16.997015221290535 -11"/><path fill="currentColor" d="M50 19.12q-7 0 -16.577518315797274 -7q11 2 16.577518315797274 7"/><path fill="currentColor" d="M50 19.12q-7 0 -16.577518315797274 11q11 -2 16.577518315797274 -11"/><path fill="currentColor" d="M56 18.14q-7 0 -15.49021147559094 -7q11 2 15.49021147559094 7"/><path fill="currentColor" d="M56 18.14q-7 0 -15.49021147559094 11q11 -2 15.49021147559094 -11"/><path fill="currentColor" d="M62 17.16q-7 0 -13.845488054989886 -7q11 2 13.845488054989886 7"/><path fill="currentColor" d="M62 17.16q-7 0 -13.845488054989886 11q11 -2 13.845488054989886 -11"/><path fill="currentColor" d="M68 16.18q-7 0 -11.810335447627775 -7q11 2 11.810335447627775 7"/><path fill="currentColor" d="M68 16.18q-7 0 -11.810335447627775 11q11 -2 11.810335447627775 -11"/><path fill="currentColor" d="M74 15.2q-7 0 -9.59138099600694 -7q11 2 9.59138099600694 7"/><path fill="currentColor" d="M74 15.2q-7 0 -9.59138099600694 11q11 -2 9.59138099600694 -11"/><g fill="#b43e28"><circle cx="71" cy="11" r="4"/><circle cx="79" cy="9" r="3"/><circle cx="77" cy="18" r="4"/></g></svg></div><p>Drag across letters and lift to submit, or tap letters and press Submit.</p></div><p class="demo">Trace GIFTS, then find the three-letter helper. No timer or points.</p><button id="exitPractice" class=pill onclick="home()">Exit practice</button></section><div id=scores></div><div class=game><div><div class=row><b>ASL clues</b><span id=count></span></div><div class=cards></div><div class=theme></div></div>
+<div class="byline"><span>By Andrew Wetzel &amp; Liam Bailey</span></div></div>
+<header><button id=levels><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16M4 12h16M4 19h16"/></svg>Levels</button><strong role="button" tabindex="0" aria-label="Sign Search home" onclick="home()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();home()}"><svg viewBox="0 0 44 48" aria-hidden="true"><g transform="rotate(-16 22 24)"><path fill="#cb4c30" d="M9 38V15C9-2 33-2 33 15v7c8-11 15-2 6 8l-8 9Z"/><path stroke="#fff7e7" stroke-width="2" d="M21 10v17m-7-13 14 9m-14 0 14-9"/><rect x="6" y="35" width="27" height="9" rx="3" fill="#18483f"/></g></svg>Sign Search</strong><nav><button id=help aria-label="How to play">How to play <span>?</span></button></nav></header>
+<main><section><div class="intro"><b id=level></b><div class="headline"><svg class="sprig" aria-hidden="true" viewBox="0 0 94 38"><path d="M4 26 Q42 22 88 13" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="currentColor" d="M14 25q-7 0 -10 -7q11 2 10 7"/><path fill="currentColor" d="M14 25q-7 0 -10 11q11 -2 10 -11"/><path fill="currentColor" d="M20 24.02q-7 0 -12.201965924312825 -7q11 2 12.201965924312825 7"/><path fill="currentColor" d="M20 24.02q-7 0 -12.201965924312825 11q11 -2 12.201965924312825 -11"/><path fill="currentColor" d="M26 23.04q-7 0 -14.180368089536746 -7q11 2 14.180368089536746 7"/><path fill="currentColor" d="M26 23.04q-7 0 -14.180368089536746 11q11 -2 14.180368089536746 -11"/><path fill="currentColor" d="M32 22.06q-7 0 -15.734340978106989 -7q11 2 15.734340978106989 7"/><path fill="currentColor" d="M32 22.06q-7 0 -15.734340978106989 11q11 -2 15.734340978106989 -11"/><path fill="currentColor" d="M38 21.08q-7 0 -16.706111022024572 -7q11 2 16.706111022024572 7"/><path fill="currentColor" d="M38 21.08q-7 0 -16.706111022024572 11q11 -2 16.706111022024572 -11"/><path fill="currentColor" d="M44 20.1q-7 0 -16.997015221290535 -7q11 2 16.997015221290535 7"/><path fill="currentColor" d="M44 20.1q-7 0 -16.997015221290535 11q11 -2 16.997015221290535 -11"/><path fill="currentColor" d="M50 19.12q-7 0 -16.577518315797274 -7q11 2 16.577518315797274 7"/><path fill="currentColor" d="M50 19.12q-7 0 -16.577518315797274 11q11 -2 16.577518315797274 -11"/><path fill="currentColor" d="M56 18.14q-7 0 -15.49021147559094 -7q11 2 15.49021147559094 7"/><path fill="currentColor" d="M56 18.14q-7 0 -15.49021147559094 11q11 -2 15.49021147559094 -11"/><path fill="currentColor" d="M62 17.16q-7 0 -13.845488054989886 -7q11 2 13.845488054989886 7"/><path fill="currentColor" d="M62 17.16q-7 0 -13.845488054989886 11q11 -2 13.845488054989886 -11"/><path fill="currentColor" d="M68 16.18q-7 0 -11.810335447627775 -7q11 2 11.810335447627775 7"/><path fill="currentColor" d="M68 16.18q-7 0 -11.810335447627775 11q11 -2 11.810335447627775 -11"/><path fill="currentColor" d="M74 15.2q-7 0 -9.59138099600694 -7q11 2 9.59138099600694 7"/><path fill="currentColor" d="M74 15.2q-7 0 -9.59138099600694 11q11 -2 9.59138099600694 -11"/><g fill="#b43e28"><circle cx="71" cy="11" r="4"/><circle cx="79" cy="9" r="3"/><circle cx="77" cy="18" r="4"/></g></svg><h1></h1><svg class="sprig" aria-hidden="true" viewBox="0 0 94 38"><path d="M4 26 Q42 22 88 13" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="currentColor" d="M14 25q-7 0 -10 -7q11 2 10 7"/><path fill="currentColor" d="M14 25q-7 0 -10 11q11 -2 10 -11"/><path fill="currentColor" d="M20 24.02q-7 0 -12.201965924312825 -7q11 2 12.201965924312825 7"/><path fill="currentColor" d="M20 24.02q-7 0 -12.201965924312825 11q11 -2 12.201965924312825 -11"/><path fill="currentColor" d="M26 23.04q-7 0 -14.180368089536746 -7q11 2 14.180368089536746 7"/><path fill="currentColor" d="M26 23.04q-7 0 -14.180368089536746 11q11 -2 14.180368089536746 -11"/><path fill="currentColor" d="M32 22.06q-7 0 -15.734340978106989 -7q11 2 15.734340978106989 7"/><path fill="currentColor" d="M32 22.06q-7 0 -15.734340978106989 11q11 -2 15.734340978106989 -11"/><path fill="currentColor" d="M38 21.08q-7 0 -16.706111022024572 -7q11 2 16.706111022024572 7"/><path fill="currentColor" d="M38 21.08q-7 0 -16.706111022024572 11q11 -2 16.706111022024572 -11"/><path fill="currentColor" d="M44 20.1q-7 0 -16.997015221290535 -7q11 2 16.997015221290535 7"/><path fill="currentColor" d="M44 20.1q-7 0 -16.997015221290535 11q11 -2 16.997015221290535 -11"/><path fill="currentColor" d="M50 19.12q-7 0 -16.577518315797274 -7q11 2 16.577518315797274 7"/><path fill="currentColor" d="M50 19.12q-7 0 -16.577518315797274 11q11 -2 16.577518315797274 -11"/><path fill="currentColor" d="M56 18.14q-7 0 -15.49021147559094 -7q11 2 15.49021147559094 7"/><path fill="currentColor" d="M56 18.14q-7 0 -15.49021147559094 11q11 -2 15.49021147559094 -11"/><path fill="currentColor" d="M62 17.16q-7 0 -13.845488054989886 -7q11 2 13.845488054989886 7"/><path fill="currentColor" d="M62 17.16q-7 0 -13.845488054989886 11q11 -2 13.845488054989886 -11"/><path fill="currentColor" d="M68 16.18q-7 0 -11.810335447627775 -7q11 2 11.810335447627775 7"/><path fill="currentColor" d="M68 16.18q-7 0 -11.810335447627775 11q11 -2 11.810335447627775 -11"/><path fill="currentColor" d="M74 15.2q-7 0 -9.59138099600694 -7q11 2 9.59138099600694 7"/><path fill="currentColor" d="M74 15.2q-7 0 -9.59138099600694 11q11 -2 9.59138099600694 -11"/><g fill="#b43e28"><circle cx="71" cy="11" r="4"/><circle cx="79" cy="9" r="3"/><circle cx="77" cy="18" r="4"/></g></svg></div><p>Drag across letters and lift to submit, or tap letters and press Submit.</p></div><p class="demo">Trace GIFTS, then find the three-letter helper. No timer or points.</p><button id="exitPractice" class=pill onclick="home()">Exit practice</button></section><div class=game><div><div class=row><b>ASL clues</b><span id=count></span></div><div class=cards></div><div class=theme></div></div>
 <div><div class=row><b>Letter grid</b><span id=progress></span></div><div class=board></div><div id=status role=status></div><div class=actions><button class=pill id=clear><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19L19 5"/></svg>Clear</button><button class=pill id=hint>Hint</button><button class=primary id=submit disabled><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>Submit</button></div></div></div></main>
-<footer><div class=footnav><button onclick="home()">Home</button><span>Andrew Wetzel &amp; Liam Bailey · Period 1</span><button onclick="scan()">Show QR code</button></div>ASL holiday review · Hand illustrations from <a href="https://commons.wikimedia.org/wiki/File:Asl_alphabet_gallaudet.svg" target="_blank" rel="noopener">Wikimedia Commons</a> (CC0)</footer>
+<footer><div class=footnav><button onclick="home()">Home</button><span>Andrew Wetzel &amp; Liam Bailey · Period 1</span><button onclick="options()">Settings</button><button onclick="scan()">Show QR code</button></div>ASL holiday review · Hand illustrations from <a href="https://commons.wikimedia.org/wiki/File:Asl_alphabet_gallaudet.svg" target="_blank" rel="noopener">Wikimedia Commons</a> (CC0)</footer>
 <dialog><button id=close aria-label=Close>×</button><article></article></dialog>
 <script>
 const rounds=[["Bundle up!",5,["Cold","Snow","Blanket","Warm","Winter"],[6,7,8,9,4,3,2,1,0,5,10,11,16,15,20,21,22,17,18,23,24,19,14,13,12]],["Three, two, one…",6,["Party","Music","Celebrate","Midnight","New Year’s Eve"],[34,35,29,28,27,33,32,26,25,31,37,36,30,24,18,19,20,21,22,23,17,11,5,4,3,2,8,7,1,0,6,12,13,14,15,9,10,16]],["Eight nights of light",7,["Jewish","Temple","Play","Potato Pancakes","Hanukkah"],[39,40,41,34,27,20,19,18,25,26,33,32,31,30,29,28,21,14,7,0,1,8,15,22,23,24,17,16,9,2,3,10,11,4,5,6,13,12]],["The night before",7,["Bell","Angel","Jesus","Decorate","Christmas Tree","Christmas Eve"],[44,43,42,35,36,37,30,29,28,21,14,7,0,1,2,3,4,5,6,13,20,19,12,11,10,9,8,15,16,17,18,25,32,33,26,27,34,41,40,39,46,45,38,31,24,23,22]],["Where the elves work",7,["Santa","Snow Ball","Snowman","Snow Angel","Cookies and Milk","North Pole"],[53,54,55,48,47,46,45,44,43,42,35,28,29,30,31,32,25,24,23,22,21,14,15,8,7,0,1,2,3,4,5,6,13,12,11,10,9,16,17,18,19,20,27,26,33,34,41,40,39,38,37,36]]]
@@ -673,7 +674,8 @@ const hands={"A":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5v
 const $=s=>document.querySelector(s),board=$('.board'),dlg=$('dialog'),key='holiday-sign-search-1'
 let state={level:0,solved:[[],[],[],[],[]],hints:0}
 try{state=JSON.parse(localStorage.getItem(key))||state}catch{}
-state={scores:[],solo:0,turn:0,timer:false,challenge:false,project:false,sound:false,orders:[],pending:null,reveals:0,...state}
+// Keep saved puzzle progress, discarding previous multiplayer settings.
+state={level:state.level,solved:state.solved,hints:state.hints,solo:state.solo||0,orders:state.orders||[],sound:!!state.sound}
 let practiceState=null
 function save(){if(practiceState)return;try{localStorage.setItem(key,JSON.stringify(state))}catch{}}
 let order,title,c,words,paths,letters,solved,selection=[],pointer=null,tip=[],rows
@@ -692,8 +694,8 @@ function selectPhotos(input){
  render();$('#photoCount').textContent=used+' matched out of '+input.files.length+'. '+localPics.size+' photo clues active.'
 }
 function frames(g){return '<div class=frames>'+g.map(x=>'<img alt="" src="'+x+'">').join('')+'</div>'}
-function modal(html,large=false){pause();scorebar();$('#close').hidden=state.pending!=null;dlg.className=large?'large':'';$('article').innerHTML=html;if(!dlg.open)dlg.showModal()}
-dlg.addEventListener('click',e=>{if(e.target!==dlg||state.pending!=null)return;const r=dlg.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dlg.close()})
+function modal(html,large=false){dlg.className=large?'large':'';$('article').innerHTML=html;if(!dlg.open)dlg.showModal()}
+dlg.addEventListener('click',e=>{if(e.target!==dlg)return;const r=dlg.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dlg.close()})
 $('#close').onclick=()=>dlg.close()
 function show(i){
  let gs=groups(words[i])
@@ -701,14 +703,14 @@ function show(i){
 }
 function lengths(w){return w.split(' ').map(x=>clean(x).length).join(' + ')+' letters'}
 function load(n){
- fresh();dlg.close();state.level=n;save();[title,c,words,order]=practiceState?practiceRound:rounds[n];order=state.orders[n]||order;solved=state.solved[n];letters=[];let off=0
+ pointer=null;dlg.close();state.level=n;save();[title,c,words,order]=practiceState?practiceRound:rounds[n];order=state.orders[n]||order;solved=state.solved[n];letters=[];let off=0
  paths=words.map(w=>Array.from(clean(w),l=>{let j=order[off++];letters[j]=l;return j}))
  rows=Math.ceil(letters.length/c)
  $('#level').textContent=practiceState?'Unscored practice':'ASL Holidays   •   Level '+(n+1)+' of 5'
  $('main h1').textContent=title
  board.style.cssText='--cols:'+c+';--rows:'+rows+';grid-template-columns:repeat('+c+',1fr);grid-template-rows:repeat('+rows+',1fr);--ratio:'+c+'/'+rows
  board.innerHTML='<svg></svg>'+Array.from({length:rows*c},(_,j)=>letters[j]?'<button class=tile data-j='+j+'>'+letters[j]+'</button>':'<div></div>').join('')
- selection=[];tip=[];scorebar();render();message(state.timer?'Start the timer':'Drag or tap letters')
+ selection=[];tip=[];render();message('Drag or tap letters')
 }
 function render(){
  let last=words.length-1
@@ -748,7 +750,7 @@ function message(s){
 }
 function reset(s='Drag or tap letters'){selection=[];message(s);draw()}
 function pick(j){
- if(blocked()||j==null||!letters[j]||solved.length===words.length)return
+ if(j==null||!letters[j]||solved.length===words.length)return
  let prev=selection.at(-1)
  if(prev===j)return
  if(selection.at(-2)===j)selection.pop()
@@ -760,7 +762,7 @@ function pick(j){
  draw()
 }
 function submitGuess(){
- if(!selection.length||dlg.open||blocked())return
+ if(!selection.length||dlg.open)return
  pointer=null
  const guess=selection.map(k=>letters[k]).join('')
  const i=words.findIndex(w=>clean(w)===guess)
@@ -793,7 +795,7 @@ function trace(e){
  }
 }
 board.onpointerdown=e=>{
- if(e.button!==0||e.target.dataset.j===undefined||pointer!==null||blocked()||solved.length===words.length)return
+ if(e.button!==0||e.target.dataset.j===undefined||pointer!==null||solved.length===words.length)return
  const rect=board.getBoundingClientRect()
  lastPoint=[e.clientX-rect.left,e.clientY-rect.top]
  dragging=false;originTile=+e.target.dataset.j;pointer=e.pointerId
@@ -812,12 +814,11 @@ board.onclick=e=>{if(e.detail===0)pick(+e.target.dataset.j)}
 $('#clear').onclick=()=>reset()
 $('#hint').onclick=()=>{
  let i=words.findIndex((_,i)=>!solved.includes(i))
- if(i<0)return results();if(blocked())return
+ if(i<0)return results();
  tip=paths[i].slice(0,tip.length+1);state.hints++;save();reset((i===words.length-1?'Theme':'Sign '+(i+1))+' starts with '+tip.map(j=>letters[j]).join(''))
 }
-$('#help').onclick=()=>modal('<h2>How to play</h2><p>Read each fingerspelled clue from left to right. Spaces separate words. Tap a clue to enlarge it. In team mode, perform the vocabulary sign after solving.</p><p>Drag or tap neighboring letters in any direction, including diagonally. Turn corners freely. Skip spaces and punctuation. Use a tile once per answer. Lift your finger or release the mouse after dragging to submit. If you tap one letter at a time, press Submit or Enter.</p><p>Correct answers light up in blue. The title hints at a hidden gold answer. Find both the signs and the theme to advance.</p><p>Use Host to choose teams, turn on sound, shuffle or present. The timer pauses when a menu opens. Press Resume to continue. An incorrect guess clears the selection so you can try again.</p><p>Tap the previous letter to undo, or Clear to try again. Hint shows one more letter each time. Blue and gold paths show the intended spelling, even if you found another route.</p><button class=primary onclick="dlg.close()">Got it</button>')
-let deadline=0,remaining=30000,ticking=false,audioCtx
-const teams=()=>state.scores.length, active=()=>teams()?'Team '+(state.turn+1):'Solo'
+$('#help').onclick=()=>modal('<h2>How to play</h2><p>Read each fingerspelled clue from left to right. Spaces separate words. Tap a clue to enlarge it. Try performing the vocabulary sign after solving.</p><p>Drag or tap neighboring letters in any direction, including diagonally. Turn corners freely. Skip spaces and punctuation. Use a tile once per answer. Lift your finger or release the mouse after dragging to submit. If you tap one letter at a time, press Submit or Enter.</p><p>Correct answers light up in blue. The title hints at a hidden gold answer. Find both the signs and the theme to advance.</p><p>An incorrect guess clears the selection so you can try again.</p><p>Tap the previous letter to undo, or Clear to try again. Hint shows one more letter each time. Blue and gold paths show the intended spelling, even if you found another route.</p><button class=primary onclick="dlg.close()">Got it</button>')
+let audioCtx
 function sound(paper=false){
  if(!state.sound)return
  try{
@@ -830,53 +831,13 @@ function sound(paper=false){
  src.buffer=buf;src.connect(filter).connect(ctx.destination);src.start()
  }catch{}
 }
-function pause(){
- if(ticking)remaining=Math.max(0,deadline-performance.now())
- ticking=false
-}
-function fresh(){pause();remaining=30000;pointer=null}
-function pass(){
- fresh();if(teams())state.turn=(state.turn+1)%teams()
- save();reset(active()+' to play');scorebar()
-}
-function clock(){
- if(ticking)pause()
- else{deadline=performance.now()+remaining;ticking=true}
- scorebar()
-}
-function scorebar(){
- document.body.classList.toggle('project',state.project)
- $('#scores').innerHTML=teams()||state.timer?'<div class="strip">'+state.scores.map((v,i)=>'<span class="'+(i===state.turn?'turn':'')+'">'+(i===state.turn?'▶ ':'')+'Team '+(i+1)+' <b>'+v+'</b></span>').join('')+(state.timer?'<button class=primary onclick="clock()">'+(ticking?'Pause':remaining===30000?'Start':'Resume')+' · <span id=seconds>'+Math.ceil(remaining/1000)+'</span>s</button>':'')+(teams()?'<button class=pill onclick="pass()">Pass</button>':'')+'</div>':''
-}
-setInterval(()=>{
- if(!ticking)return
- const left=Math.ceil((deadline-performance.now())/1000)
- if(left>0){if($('#seconds'))$('#seconds').textContent=left;return}
- const prev=active();pass();sound(true)
- modal('<small>Time’s up</small><h2>'+prev+' ran out of time</h2><p>'+(teams()?active()+' plays next.':'Try another 30 seconds.')+'</p><button class=primary onclick="dlg.close();clock()">Start turn</button>')
-},100)
-function blocked(){
- if(state.pending!=null){challenge();return true}
- if(state.timer&&!ticking&&solved.length<words.length){message('Start the timer first');return true}
- return false
-}
-function challenge(){
- const i=state.pending
- modal('<small class="challenge">'+active()+' · Sign challenge</small><h2>'+words[i]+'</h2><p>Sign this answer from memory. The host decides whether the sign earns the point.</p><div class=tools><button class=primary onclick="finish(true)">Correct · +1</button><button class=pill onclick="finish(false)">No point</button></div><p>The word stays on the board either way.</p>')
-}
-function finish(ok){
- const i=state.pending,bonus=i===words.length-1,pts=ok?(bonus?2:1):0,who=active()
- state.pending=null
- if(teams())state.scores[state.turn]+=pts
- else state.solo+=pts
- solved.push(i);tip=[];dlg.close();pass();render();sound(true)
- message(practiceState?'✓ '+words[i]+' · Now find the helper':(teams()?who+' · ':'')+words[i]+' +'+pts)
- if(solved.length===words.length)results()
-}
 function found(i){
- fresh();selection=[];state.pending=i;save();scorebar()
- if(state.challenge&&i!==words.length-1)challenge()
- else finish(true)
+ const pts=i===words.length-1?2:1
+ state.solo+=pts
+ solved.push(i);selection=[];tip=[];pointer=null
+ save();render();sound(true)
+ message(practiceState?'✓ '+words[i]+' · Now find the helper':words[i]+' +'+pts)
+ if(solved.length===words.length)results()
 }
 function wrong(){
  pointer=null;reset('Try again')
@@ -893,57 +854,29 @@ function shuffle(){
  if(p.join()===order.join())p.reverse()
  state.orders[state.level]=p;load(state.level);sound(true);message('Grid shuffled')
 }
-function answerKey(){
- modal('<small>Host copy · Level '+(state.level+1)+'</small><h2>Answer key</h2><p>Reveal fills the answer without awarding points.</p>'+words.map((w,i)=>'<button class=row '+(solved.includes(i)?'disabled':'')+' onclick="reveal('+i+')">'+(i===words.length-1?'Theme':i+1)+'. '+w+'<span>'+(solved.includes(i)?'Found':'Reveal')+'</span></button>').join('')+'<button onclick="host()">Back to host</button>')
-}
-function reveal(i){
- if(solved.includes(i))return
- solved.push(i);state.reveals++;tip=[];selection=[];save();dlg.close();render();message(words[i]+' · revealed')
- if(solved.length===words.length){fresh();scorebar();results()}
-}
-function adjust(i,d){state.scores[i]+=d;save();scorebar();host()}
-function configure(n){
- if(n===teams())return
- state.scores=Array.from({length:n},(_,i)=>state.scores[i]||0)
- state.turn=0;state.timer=state.challenge=!!n;fresh();save();scorebar();host()
-}
-function toggle(k){
- state[k]=!state[k];if(k==='timer')fresh()
- save();scorebar();host();if(k==='sound')sound(true)
-}
-async function screenMode(){
- try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen();host()}
- catch{$('#notice').textContent='Fullscreen is unavailable here. Open the file in Chrome or use your browser’s fullscreen command.'}
-}
-function host(){
- modal('<small>Classroom controls</small><h2>Host desk</h2><div class=setting><b>Players</b><select aria-label="Team count" onchange="configure(+this.value)">'+[0,2,3,4,5].map(n=>'<option value="'+n+'" '+(n===teams()?'selected':'')+'>'+(n?n+' teams':'Solo')+'</option>').join('')+'</select></div><p>Play on one screen. Earn 1 point per sign and 2 for the hidden theme.</p>'+
- state.scores.map((v,i)=>'<div class=setting>Team '+(i+1)+(i===state.turn?' · up next':'')+'<div><button aria-label="Subtract from team '+(i+1)+'" onclick="adjust('+i+',-1)">−</button> <b>'+v+'</b> <button aria-label="Add to team '+(i+1)+'" onclick="adjust('+i+',1)">+</button></div></div>').join('')+
- '<div class="tools switches">'+Object.entries({timer:'30-second timer',challenge:'Sign challenge',project:'Projector',sound:'Sound'}).map(([k,name])=>'<button class=pill aria-pressed="'+state[k]+'" onclick="toggle(\''+k+'\')">'+name+' · '+(state[k]?'On':'Off')+'</button>').join('')+
- '<button class=pill onclick="screenMode()">'+(document.fullscreenElement?'Exit fullscreen':'Fullscreen')+'</button><button class=pill onclick="shuffle()">Shuffle grid</button></div><p id=notice>Shuffling keeps solved words. Removing a team clears its score.</p><div class=setting><label>Jump to level <select aria-label="Jump to level" onchange="load(+this.value)">'+rounds.map((r,i)=>'<option value="'+i+'" '+(i===state.level?'selected':'')+'>'+(i+1)+'</option>').join('')+'</select></label><button onclick="answerKey()">Answer key</button></div><div class=tools><button class=pill onclick="photoEditor()">Add sign photos</button><button class=pill onclick="scan()">Show QR code</button></div><details><summary>Import several class photos</summary><p>Choose your own sign pictures named for the answers, such as cold.jpg or Snow Ball.png. Photos stay on this device until you reload. Use one JPG, PNG or WebP per clue.</p><input type=file multiple accept="image/png,image/jpeg,image/webp" onchange="selectPhotos(this)"><p id=photoCount></p></details><div class=tools><button class=primary onclick="dlg.close()">Play</button><button onclick="results(true)">Results</button><button onclick="restart()">New game</button></div>')
+function options(){
+ modal('<h2>Game settings</h2><div class=tools><button class=pill onclick="state.sound=!state.sound;save();sound(true);options()">Sound · '+(state.sound?'On':'Off')+'</button><button class=pill onclick="shuffle()">Shuffle grid</button><button class=pill onclick="photoEditor()">Add sign photos</button></div><p>Shuffling keeps solved words.</p><details><summary>Import several photos</summary><p>Choose your own pictures named for the answers. Photos stay in this tab until reload.</p><input type=file multiple accept="image/png,image/jpeg,image/webp" onchange="selectPhotos(this)"><p id=photoCount></p></details><button class=primary onclick="dlg.close()">Back to grid</button>')
 }
 function results(final=false){
  if(practiceState)return practiceEnd()
- const n=state.level,end=final||n===4,best=Math.max(...state.scores),winners=state.scores.flatMap((v,i)=>v===best?['Team '+(i+1)]:[])
- const headline=end?(teams()?(winners.length>1?winners.join(' & ')+' tie!':winners[0]+' wins!'):(state.solved.flat().length===27?'All five levels complete!':'Holiday results')):'Level '+(n+1)+' complete!'
- modal('<div class=issue><small>Sign Search &nbsp; / &nbsp; '+(end?'Final edition':'Holiday edition')+'</small><h2>'+headline+'</h2><p>'+(teams()?state.scores.map((v,i)=>'Team '+(i+1)+' · '+v).join(' &nbsp; | &nbsp; '):state.solo+(state.solo===1?' point':' points'))+'</p><p>'+state.solved.flat().length+' of 27 filled · '+state.reveals+' revealed · '+state.hints+' '+(state.hints===1?'hint':'hints')+'</p>'+(end?'':'<p>'+words.join(' · ')+'</p><h3>Up next &nbsp; '+rounds[n+1][0]+'</h3>')+(end?'<button class=primary onclick="review()">Review vocabulary</button><button class=pill onclick="restart()">Play again</button>':'<button class=primary onclick="load('+(n+1)+')">Next level</button>')+'</div>')
+ const n=state.level,end=final||n===4
+ const headline=end?(state.solved.flat().length===27?'All five levels complete!':'Holiday results'):'Level '+(n+1)+' complete!'
+ modal('<div class=issue><small>Sign Search &nbsp; / &nbsp; '+(end?'Final edition':'Holiday edition')+'</small><h2>'+headline+'</h2><p>'+(state.solo+(state.solo===1?' point':' points'))+'</p><p>'+state.solved.flat().length+' of 27 filled · '+state.hints+' '+(state.hints===1?'hint':'hints')+'</p>'+(end?'':'<p>'+words.join(' · ')+'</p><h3>Up next &nbsp; '+rounds[n+1][0]+'</h3>')+(end?'<button class=primary onclick="review()">Review vocabulary</button><button class=pill onclick="restart()">Play again</button>':'<button class=primary onclick="load('+(n+1)+')">Next level</button>')+'</div>')
 }
 function restart(){
- modal('<h2>Start over?</h2><p>Clear all five levels, scores and hints. Your team and display settings stay the same.</p><button class=primary onclick="newGame()">Reset game</button>')
+ modal('<h2>Start over?</h2><p>Clear all five levels, scores and hints.</p><button class=primary onclick="newGame()">Reset game</button>')
 }
 function newGame(){
- Object.assign(state,{solved:rounds.map(()=>[]),orders:[],hints:0,turn:0,solo:0,reveals:0,pending:null})
- state.scores.fill(0);load(0)
+ Object.assign(state,{solved:rounds.map(()=>[]),orders:[],hints:0,solo:0})
+ load(0)
 }
-$('#host').onclick=host
-dlg.oncancel=e=>{if(state.pending!=null)e.preventDefault()}
 $('#levels').onclick=()=>modal('<small>ASL holidays</small><h2>Levels</h2>'+rounds.map(([t,,ws],i)=>'<button class="row levelrow" aria-current="'+(state.level===i)+'" '+(i&&state.solved[i-1].length!==rounds[i-1][2].length?'disabled':'')+' onclick="load('+i+')">'+'<b>0'+(i+1)+'</b>'+t+'<span>'+state.solved[i].length+'/'+ws.length+'</span></button>').join('')+'<button onclick="restart()">Start over</button>')
 const practiceRound=['Santa’s helper',3,['Gifts','Elf'],[0,1,2,5,4,3,6,7]]
 const vocabulary=rounds.flatMap(r=>r[2])
 const classURL='https://wetzel26d.github.io/sign-search-asl/'
 function home(){
- if(state.pending!=null)return
  if(practiceState)leavePractice()
- fresh();dlg.close();document.body.classList.add('cover')
+ pointer=null;dlg.close();document.body.classList.add('cover')
  const count=state.solved.flat().length
  $('#begin').textContent=count===27?'See results':count?'Continue game':'Start game'
  $('#resume').textContent=count?count+' of 27 answers filled on this device':'Five levels · 27 answers'
@@ -954,14 +887,9 @@ function begin(){
  load(state.level)
  if(state.solved.flat().length===27)results(true)
 }
-function classroom(){
- document.body.classList.remove('cover')
- load(state.level)
- host()
-}
 function practice(){
  practiceState=state
- state={...state,level:0,turn:0,solo:0,timer:false,challenge:false,scores:[],orders:[],solved:[[]],pending:null,hints:0}
+ state={...state,level:0,solo:0,orders:[],solved:[[]],hints:0}
  document.body.classList.remove('cover')
  document.body.classList.add('practicing')
  load(0)
@@ -978,7 +906,7 @@ function practiceEnd(){
  modal('<small>Practice complete</small><h2>Ready to play?</h2><p>You found Gifts and the hidden theme, Elf. Try signing both for a partner.</p><p>Practice leaves your score and progress unchanged.</p><div class=tools><button class=primary onclick="leavePractice();begin()">Start game</button><button class=pill onclick="home()">Home</button></div>')
 }
 function scan(){
- modal('<div class=scan><small>ASL holidays · Period 1</small><h2>Play on your phone</h2><img src="'+$('#code').src+'" alt="QR code for Sign Search"><p><a href="'+classURL+'">wetzel26d.github.io/sign-search-asl</a></p><p>Each device has its own game. For team play, take turns on the host’s screen.</p></div>',true)
+ modal('<div class=scan><small>ASL holidays · Period 1</small><h2>Play on your phone</h2><img src="'+$('#code').src+'" alt="QR code for Sign Search"><p><a href="'+classURL+'">wetzel26d.github.io/sign-search-asl</a></p><p>Each device has its own game.</p></div>',true)
 }
 function review(n=0){
  const i=(n+vocabulary.length)%vocabulary.length,w=vocabulary[i]
@@ -987,8 +915,8 @@ function review(n=0){
  modal('<div class=study><small>Vocabulary review · '+(i+1)+' of '+vocabulary.length+'</small><h2>'+w+'</h2><p>Sign it from memory, then check with a partner.</p><details><summary>Show '+(pic?'class photo and ':'')+'fingerspelling</summary>'+(pic?'<img class=studyPhoto src="'+pic+'" alt="Class sign for '+w+'">':'')+w.split(' ').map(t=>frames([...clean(t)].map(c=>hands[c]))).join('')+'</details><div class=tools><button class=pill onclick="review('+(i-1)+')">Previous</button><button class=primary onclick="review('+(i+1)+')">Next word</button></div><label>Level '+(section+1)+' · '+rounds[section][0]+' <select aria-label="Review word" onchange="review(+this.value)">'+vocabulary.map((v,j)=>'<option value="'+j+'" '+(i===j?'selected':'')+'>'+v+'</option>').join('')+'</select></label><br><button class=pill onclick="results(true)">Back to results</button></div>',true)
 }
 function photoEditor(){
- const list=rounds.flatMap(r=>r[2].slice(0,-1))
- modal('<small>Host desk</small><h2>Class sign photos</h2><p>Choose a word and add a picture you have permission to use. Photos stay in this tab until you reload.</p><label>Clue <select id=photoWord onchange="photoPreview()">'+list.map(w=>'<option>'+w+'</option>').join('')+'</select></label><div id=previewPhoto></div><div class=tools><label class=pill>Take photo<input type=file accept="image/*" capture="user" onchange="putPhoto(this)" hidden></label><label class=pill>Choose photo<input type=file accept="image/*" onchange="putPhoto(this)" hidden></label></div><p role=status id=photoStatus></p><button class=primary onclick="host()">Back to host</button>')
+ const list=rounds.flatMap((r,n)=>r[2].slice(0,-1).map((w,i)=>'<option value="'+clean(w)+'">Level '+(n+1)+' · Clue '+(i+1)+'</option>'))
+ modal('<small>Game settings</small><h2>Class sign photos</h2><p>Choose a clue and add a picture you have permission to use. Photos stay in this tab until you reload.</p><label>Clue <select id=photoWord onchange="photoPreview()">'+list.join('')+'</select></label><div id=previewPhoto></div><div class=tools><label class=pill>Take photo<input type=file accept="image/*" capture="user" onchange="putPhoto(this)" hidden></label><label class=pill>Choose photo<input type=file accept="image/*" onchange="putPhoto(this)" hidden></label></div><p role=status id=photoStatus></p><button class=primary onclick="options()">Back to settings</button>')
  photoPreview()
 }
 function photoPreview(){
@@ -1012,6 +940,5 @@ async function putPhoto(input){
  if(url)localPics.set(name,url);else localPics.delete(name)
  photoPreview();render()
 }
-
-load(state.level);if(state.pending!=null)challenge();else home();new ResizeObserver(draw).observe(board)
+load(state.level);home();new ResizeObserver(draw).observe(board)
 </script></html>

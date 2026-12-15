@@ -2,7 +2,7 @@
 
 [Play the five rounds](https://wetzel26d.github.io/sign-search-asl/)
 
-Read the first and last fingerspelled letters on each card. Open a card for the whole word, connect neighboring letters and press **Submit**. Find the hidden theme for a bonus.
+Read each complete fingerspelled clue, then drag through neighboring letters and release to submit. You can also tap individual letters and press **Submit**. Select a clue to enlarge it. Find the hidden theme for a bonus.
 
 ![First round of Sign Search](preview.jpg)
 

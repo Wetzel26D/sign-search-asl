@@ -677,7 +677,7 @@ const $=s=>document.querySelector(s),board=$('.board'),dlg=$('dialog'),key='holi
 let state={level:0,solved:[[],[],[],[],[]],hints:0}
 try{state=JSON.parse(localStorage.getItem(key))||state}catch{}
 // Keep saved puzzle progress, discarding previous multiplayer settings.
-state={level:state.level,solved:state.solved,hints:state.hints,solo:state.solo||0,orders:state.orders||[],sound:!!state.sound}
+state={hintLog:state.hintLog||[],level:state.level,solved:state.solved,hints:state.hints,solo:state.solo||0,orders:state.orders||[],sound:!!state.sound}
 let practiceState=null
 function save(){if(practiceState)return;try{localStorage.setItem(key,JSON.stringify(state))}catch{}}
 let order,title,c,words,paths,letters,solved,selection=[],pointer=null,tip=[],rows
@@ -712,7 +712,7 @@ function load(n){
  $('main h1').textContent=title
  board.style.cssText='--cols:'+c+';--rows:'+rows+';grid-template-columns:repeat('+c+',1fr);grid-template-rows:repeat('+rows+',1fr);--ratio:'+c+'/'+rows
  board.innerHTML='<svg></svg>'+Array.from({length:rows*c},(_,j)=>letters[j]?'<button class=tile data-j='+j+'>'+letters[j]+'</button>':'<div></div>').join('')
- selection=[];tip=[];render();message('Drag or tap letters')
+ selection=[];restoreTip();render();message('Drag or tap letters')
 }
 $('#advance').onclick=()=>{
  if(solved.length!==words.length)return
@@ -732,8 +732,20 @@ function render(){
  return '<button class="card '+(ok?'done ':'')+(clean(w).length>10&&!localPics.has(clean(w))?'twoline':'')+'" onclick="show('+i+')" aria-label="Enlarge clue '+(i+1)+', '+(ok?w:lengths(w))+'"><i>0'+(i+1)+'</i><div class="sequence">'+images+'</div><span class="answer">'+(ok?'✓ '+w:lengths(w))+'</span></button>'}).join('')
  $('.theme').innerHTML='<span>Hidden theme</span><div>'+(solved.includes(last)?'✓ '+words[last]:words[last].split(' ').map(x=>'_'.repeat(clean(x).length)).join(' &nbsp; '))+'</div>'
  $('#progress').innerHTML='<span class=meter aria-hidden=true>'+words.map((_,i)=>'<i class="'+(solved.includes(i)?'filled':'')+'"></i>').join('')+'</span>'+solved.length+' / '+words.length
- $('#hint').innerHTML=solved.length===words.length?'Results':'<svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6m-5 3h4M9 15c0-3-4-3-4-7a7 7 0 0114 0c0 4-4 4-4 7Z"/></svg>Hint'
+ updateHint()
  draw()
+}
+const hintLimit=2
+function remainingHints(){return hintLimit-(state.hintLog[state.level]?.length||0)}
+function restoreTip(){
+ const i=words.findIndex((_,j)=>!solved.includes(j))
+ const used=(state.hintLog[state.level]||[]).filter(j=>j===i).length
+ tip=i<0?[]:paths[i].slice(0,used+(practiceState&&i===0?1:0))
+}
+function updateHint(){
+ const btn=$('#hint'),done=solved.length===words.length,left=remainingHints()
+ btn.disabled=!done&&left<=0
+ btn.textContent=done?'Results':left===2?'2 hints left':left===1?'1 hint left':'No hints'
 }
 function draw(){
  $('#submit').disabled=!selection.length
@@ -826,9 +838,11 @@ $('#clear').onclick=()=>reset()
 $('#hint').onclick=()=>{
  let i=words.findIndex((_,i)=>!solved.includes(i))
  if(i<0)return results();
- tip=paths[i].slice(0,tip.length+1);state.hints++;save();reset((i===words.length-1?'Theme':'Sign '+(i+1))+' starts with '+tip.map(j=>letters[j]).join(''))
+ if(remainingHints()<=0)return
+ ;(state.hintLog[state.level]??=[]).push(i)
+ state.hints++;restoreTip();updateHint();save();reset((i===words.length-1?'Theme':'Sign '+(i+1))+' starts with '+tip.map(j=>letters[j]).join(''))
 }
-$('#help').onclick=()=>modal('<h2>How to play</h2><p>Read each fingerspelled clue from left to right. Spaces separate words. Tap a clue to enlarge it. Try performing the vocabulary sign after solving.</p><p>Drag or tap neighboring letters in any direction, including diagonally. Turn corners freely. Skip spaces and punctuation. Use a tile once per answer. Lift your finger or release the mouse after dragging to submit. If you tap one letter at a time, press Submit or Enter.</p><p>Correct answers light up in blue. The title hints at a hidden gold answer. Find both the signs and the theme to advance.</p><p>An incorrect guess clears the selection so you can try again.</p><p>Tap the previous letter to undo, or Clear to try again. Hint shows one more letter each time. Blue and gold paths show the intended spelling, even if you found another route.</p><button class=primary onclick="dlg.close()">Got it</button>')
+$('#help').onclick=()=>modal('<h2>How to play</h2><p>Read each fingerspelled clue from left to right. Spaces separate words. Tap a clue to enlarge it. Try performing the vocabulary sign after solving.</p><p>Drag or tap neighboring letters in any direction, including diagonally. Turn corners freely. Skip spaces and punctuation. Use a tile once per answer. Lift your finger or release the mouse after dragging to submit. If you tap one letter at a time, press Submit or Enter.</p><p>Correct answers light up in blue. The title hints at a hidden gold answer. Find both the signs and the theme to advance.</p><p>An incorrect guess clears the selection so you can try again.</p><p>Tap the previous letter to undo, or Clear to try again. You get two hints per level. Each one circles another letter of the first unsolved answer. Blue and gold paths show the intended spelling, even if you found another route.</p><button class=primary onclick="dlg.close()">Got it</button>')
 let audioCtx
 function sound(paper=false){
  if(!state.sound)return
@@ -845,7 +859,7 @@ function sound(paper=false){
 function found(i){
  const pts=i===words.length-1?2:1
  state.solo+=pts
- solved.push(i);selection=[];tip=[];pointer=null
+ solved.push(i);selection=[];restoreTip();pointer=null
  save();render();sound(true)
  message(practiceState?'✓ '+words[i]+' · Now find the helper':words[i]+' +'+pts)
  if(solved.length===words.length){
@@ -881,7 +895,7 @@ function restart(){
  modal('<h2>Start over?</h2><p>Clear all five levels, scores and hints.</p><button class=primary onclick="newGame()">Reset game</button>')
 }
 function newGame(){
- Object.assign(state,{solved:rounds.map(()=>[]),orders:[],hints:0,solo:0})
+ Object.assign(state,{solved:rounds.map(()=>[]),orders:[],hintLog:[],hints:0,solo:0})
  load(0)
 }
 $('#levels').onclick=()=>modal('<small>ASL holidays</small><h2>Levels</h2>'+rounds.map(([t,,ws],i)=>'<button class="row levelrow" aria-current="'+(state.level===i)+'" '+(i&&state.solved[i-1].length!==rounds[i-1][2].length?'disabled':'')+' onclick="load('+i+')">'+'<b>0'+(i+1)+'</b>'+t+'<span>'+state.solved[i].length+'/'+ws.length+'</span></button>').join('')+'<button onclick="restart()">Start over</button>')
@@ -903,7 +917,7 @@ function begin(){
 }
 function practice(){
  practiceState=state
- state={...state,level:0,solo:0,orders:[],solved:[[]],hints:0}
+ state={...state,level:0,solo:0,orders:[],hintLog:[],solved:[[]],hints:0}
  document.body.classList.remove('cover')
  document.body.classList.add('practicing')
  load(0)

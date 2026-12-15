@@ -1,0 +1,21 @@
+# Sign Search · ASL Holidays
+
+[Play the five rounds](https://wetzel26d.github.io/sign-search-asl/)
+
+Read the first and last fingerspelled letters on each card. Open a card for the whole word, connect neighboring letters and press **Submit**. Find the hidden theme for a bonus.
+
+![First round of Sign Search](preview.jpg)
+
+## Class play
+
+For a shared scoreboard, project one screen and choose **Host** to set up two to five teams. Have a player perform the vocabulary sign after finding the word. The host judges the sign. The hand drawings show fingerspelling, which is different from the vocabulary sign.
+
+Anyone opening the link on a separate device plays independently. The game saves progress in that browser. Optional class photos stay on the device until reload.
+
+## Run locally
+
+Open index.html in a browser. It contains the game, styles, fonts and hand illustrations and runs offline without a server. The preview image is for this README. The .nojekyll file enables direct static publishing on GitHub Pages.
+
+## Credits
+
+[ASL alphabet illustrations](https://commons.wikimedia.org/wiki/File:Asl_alphabet_gallaudet.svg) from Wikimedia Commons (CC0). Font licenses are included in index.html. This is an independent classroom project.
